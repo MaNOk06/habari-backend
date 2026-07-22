@@ -1,0 +1,8 @@
+node_modules
+habari.db
+habari.db-journal
+*.log
+.env
+TURSO-SETUP.md
+GOOGLE-SIGNIN-STEP.md
+DEPLOYMENT.md
